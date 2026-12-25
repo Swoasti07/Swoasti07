@@ -59,7 +59,7 @@ Develop strong problem-solving skills
 <img height="180em" src="https://streak-stats.demolab.com/?user=Swoasti07&theme=tokyonight&hide_border=true"/>
 <!-- <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Swoasti07&show_icons=true&theme=tokyonight&hide_border=true"/> -->
 
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Swoasti07&theme=tokyonight&hide_border=true"/>
+<!-- <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Swoasti07&theme=tokyonight&hide_border=true"/> -->
 
 </p>
 
